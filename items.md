@@ -1,16 +1,10 @@
 # Items
 |Image|Shortname|ID|Name|Category|Description|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|![](/2module car chassis.128.webp)|2module car chassis|-226151558|2 Module Car Chassis|Misc|2 Module Car Chassis|
-|![](/2module car.128.webp)|2module car|-866121090|2 Module Car|Misc|A motorbike.|
 |![](/2module.car.chassis.128.webp)|2module.car.chassis|-226151558|2 Module Car Chassis|Misc|2 Module Car Chassis|
 |![](/2module.car.128.webp)|2module.car|-866121090|2 Module Car|Misc|A motorbike.|
-|![](/3module car chassis.128.webp)|3module car chassis|1482871705|3 Module Car Chassis|Misc|3 Module Car Chassis|
-|![](/3module car.128.webp)|3module car|-831725027|3 Module Car|Misc|3 Module Car|
 |![](/3module.car.chassis.128.webp)|3module.car.chassis|1482871705|3 Module Car Chassis|Misc|3 Module Car Chassis|
 |![](/3module.car.128.webp)|3module.car|-831725027|3 Module Car|Misc|3 Module Car|
-|![](/4module car chassis.128.webp)|4module car chassis|385099196|4 Module Car Chassis|Misc|4 Module Car Chassis|
-|![](/4module car.128.webp)|4module car|-935322684|4 Module Car|Misc|4 Module Car|
 |![](/4module.car.chassis.128.webp)|4module.car.chassis|385099196|4 Module Car Chassis|Misc|4 Module Car Chassis|
 |![](/4module.car.128.webp)|4module.car|-935322684|4 Module Car|Misc|4 Module Car|
 |![](/50cal.mounted.128.webp)|50cal.mounted|162882477|50 Cal Turret|Weapon|50 Cal Turret|
@@ -19,7 +13,6 @@
 |![](/abovegroundpool.128.webp)|abovegroundpool|1840570710|Above Ground Pool|Fun|A large wooden pool that can be filled with water.|
 |![](/abyss.barrel.horizontal.128.webp)|abyss.barrel.horizontal|-880494890|Abyss Horizontal Storage Tank|Items|Horizontal Abyss container taken from the depths of the ocean|
 |![](/abyss.barrel.vertical.128.webp)|abyss.barrel.vertical|-919882824|Abyss Vertical Storage Tank|Items|Vertical Abyss container taken from the depths of the ocean|
-|![](/advancedblueprintfragment.128.webp)|advancedblueprintfragment|-1896395719|Advanced Blueprint Fragment|Component|Precision schematics with complex information, multiple fragments are necessary for crafting a Tier 3 Workbench.|
 |![](/advancedcoolingtea.128.webp)|advancedcoolingtea|-1498613415|Advanced Cooling Tea|Food|An advanced cooling tea, provides hydration and temporarily decreases your max and core temperature.|
 |![](/advancedcraftingtea_quality.128.webp)|advancedcraftingtea_quality|-652889722|Advanced Crafting Quality Tea|Food|An advanced crafting tea, provides hydration and temporarily increases the chances of a higher quality crafting outcome.|
 |![](/advancedwarmingtea.128.webp)|advancedwarmingtea|-334418777|Advanced Warming Tea|Food|An advanced warming tea that temporarily increases both your core and minimum temperature.|
@@ -109,7 +102,6 @@
 |![](/base.horizontal.barrel.128.webp)|base.horizontal.barrel|655356057|Base horizontal storage barrel|Items|Base horizontal storage barrel|
 |![](/base.single.shelves.128.webp)|base.single.shelves|-1695149731|Base single shelves|Items|Base single shelves|
 |![](/base.vertical.barrel.128.webp)|base.vertical.barrel|2045583965|Base vertical storage barrel|Items|Base vertical storage barrel|
-|![](/basicblueprintfragment.128.webp)|basicblueprintfragment|-143481979|Basic Blueprint Fragment|Component|Damaged diagrams containing partial information to constuct a Tier 2 Workbench for advanced crafting. Several fragments are needed.20 Basic Fragments can be pieced together to make an Advanced Fragment.|
 |![](/bathtub.planter.128.webp)|bathtub.planter|-1274093662|Bath Tub Planter|Items|A small planter with enough room to plant 3 seeds.|
 |![](/batteringram.head.repair.128.webp)|batteringram.head.repair|-479314201|Battering Ram Head|Weapon||
 |![](/batteringram.128.webp)|batteringram|-187304968|Battering Ram|Weapon|A reinforced siege weapon built for smashing through wooden and stone constructions with brute force. Must be repaired with high quality metal to keep functioning.|
@@ -211,7 +203,6 @@
 |![](/chair.icethrone.128.webp)|chair.icethrone|-1944704288|Ice Throne|Items|An Ice Throne. Fit for the one true arctic warlord.|
 |![](/chair.128.webp)|chair|1534542921|Chair|Items|Every home needs a chair. A decorative item which provides comfort while seated.|
 |![](/charcoal.128.webp)|charcoal|-1938052175|Charcoal|Resources|Byproduct from campfires and furnaces used for crafting gunpowder.|
-|![](/charity.plushie.05.128.webp)|charity.plushie.05|374496151|Humane World Charity 2026 Plushie|Items|TEXT TBD|
 |![](/charity.plushy.01.128.webp)|charity.plushy.01|2130820932|Cancer Research UK Plushie|Fun|A soft and squishy plush that provides comfort in your base. First sold on the Rust store in October 2025 to support Cancer Research UK, each purchase helped fund real-world cancer research.www.cancerresearchuk.org|
 |![](/charity.plushy.02.128.webp)|charity.plushy.02|2130820933|Ronald McDonald House UK Plushie|Fun|A soft and squishy plush that provides comfort in your base. First sold on the Rust store in October 2025 to support Ronald McDonald House Charities UK, helping ease the burden on families by providing free ‘home away from home’ accommodation near hospitals.www.rmhc.org.uk|
 |![](/charity.plushy.03.128.webp)|charity.plushy.03|2130820934|Ronald McDonald House UK 2026 Plushie|Fun|A soft and squishy plush that provides comfort in your base. First sold on the Rust store in July 2026 to support Ronald McDonald House Charities UK, helping ease the burden on families by providing free ‘home away from home’ accommodation near hospitals.www.rmhc.org.uk|
@@ -330,11 +321,13 @@
 |![](/dogtagneutral.128.webp)|dogtagneutral|1223900335|Dog Tag|Resources|Neutral Dog Tag|
 |![](/door.closer.128.webp)|door.closer|1409529282|Door Closer|Construction|Automatically closes your doors when left open.|
 |![](/door.double.hinged.bardoors.128.webp)|door.double.hinged.bardoors|-1151332840|Wooden Frontier Bar Doors|Construction|A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.The Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'.|
+|![](/door.double.hinged.metal.founders.128.webp)|door.double.hinged.metal.founders|-192352627|Founders Sheet Metal Double Door|Construction|A double door for those who were there at the beginning.|
 |![](/door.double.hinged.metal.128.webp)|door.double.hinged.metal|1390353317|Sheet Metal Double Door|Construction|Medium strength door, vulnerable to explosives.|
 |![](/door.double.hinged.toptier.128.webp)|door.double.hinged.toptier|1221063409|Armored Double Door|Construction|Extremely strong door with a hatch to see and shoot out of.|
 |![](/door.double.hinged.wood.128.webp)|door.double.hinged.wood|-1336109173|Wood Double Door|Construction|A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.The Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'.|
 |![](/door.hinged.boat.wood.128.webp)|door.hinged.boat.wood|-1063073030|Wooden Boat Door|Construction|Secure your boat with this wooden door|
 |![](/door.hinged.industrial.a.128.webp)|door.hinged.industrial.a|818733919|Industrial Door|Construction|A red industrial door with a window.|
+|![](/door.hinged.metal.founders.128.webp)|door.hinged.metal.founders|814903778|Founders Sheet Metal Door|Construction|A door for those who were there at the beginning.|
 |![](/door.hinged.metal.128.webp)|door.hinged.metal|-2067472972|Sheet Metal Door|Construction|Medium strength door, vulnerable to explosives.|
 |![](/door.hinged.toptier.128.webp)|door.hinged.toptier|1353298668|Armored Door|Construction|Extremely strong door with a hatch to see and shoot out of.|
 |![](/door.hinged.wood.128.webp)|door.hinged.wood|1729120840|Wooden Door|Construction|A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.The Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'.|
@@ -708,6 +701,7 @@
 |![](/lightupmirror.standing.128.webp)|lightupmirror.standing|1916016738|Light-Up Mirror Standing|Items|A standing light-up mirror|
 |![](/lmg.m249.128.webp)|lmg.m249|-2069578888|M249|Weapon|High damage, high rate of fire, belt fed light machine gun.|
 |![](/lock.code.a.pilot.128.webp)|lock.code.a.pilot|1586884551|Flight Control Codelock|Construction|An electronic lock made of airplane parts. Locked and unlocked with four-digit code.|
+|![](/lock.code.cobalt.128.webp)|lock.code.cobalt|890463581|Cobalt Codelock|Construction|An old scrapped codelock, used to belong to the company Cobalt. Locked and unlocked with four-digit code.|
 |![](/lock.code.128.webp)|lock.code|1159991980|Code Lock|Construction|An electronic lock. Locked and unlocked with four-digit code.|
 |![](/lock.key.128.webp)|lock.key|-850982208|Key Lock|Construction|Place on a door to prevent unwelcome guests. You can create a key to share with your friends, don't let it fall in the wrong hands!|
 |![](/locker.128.webp)|locker|-110921842|Locker|Items|A locker for keeping your clothes and armor safe!|
@@ -757,7 +751,6 @@
 |![](/military flamethrower.128.webp)|military flamethrower|703057617|Military Flame Thrower|Weapon|A Military grade flamethrower. Uses low grade fuel as ammunition.|
 |![](/milk.128.webp)|milk|325350919|Milk|Food|A small bottle of milk. Very calorie dense. Store in a fridge to separate it and create Cream.|
 |![](/minecart.planter.128.webp)|minecart.planter|1361520181|Minecart Planter|Items|A small planter with enough room to plant 2 seeds.|
-|![](/mini fridge.128.webp)|mini fridge|1174484438|Mini Fridge|Electrical|Ideal for preserving food and keeping items cool.|
 |![](/minicopter.128.webp)|minicopter|-1334255764|Minicopter|Misc|Minicopter|
 |![](/minicrossbow.128.webp)|minicrossbow|-482348853|Mini Crossbow|Weapon|A very accurate ranged weapon with a rotating barrel.|
 |![](/minifridge.128.webp)|minifridge|1174484438|Mini Fridge|Electrical|Ideal for preserving food and keeping items cool.|
@@ -1146,6 +1139,7 @@
 |![](/target.reactive.128.webp)|target.reactive|-1736356576|Reactive Target|Electrical|A reactive target that knocks down when hit, can be reset.|
 |![](/targeting.computer.128.webp)|targeting.computer|1523195708|Targeting Computer|Resources|A computer loaded with software that can analyze a video and produce rotational deltas to individual objects contained in the feed.|
 |![](/tarp.128.webp)|tarp|2019042823|Tarp|Component|A waterproof tarp.|
+|![](/tattoochair.128.webp)|tattoochair|-73737680|Tattoo Chair|Items|A reclining chair for tattooing whoever sits in it.|
 |![](/techparts.128.webp)|techparts|73681876|Tech Trash|Component|A collection of random tech parts.|
 |![](/telephone.128.webp)|telephone|1234878710|Telephone|Fun|Use the telephone to call other telephones on the island!|
 |![](/thruster.module.128.webp)|thruster.module|1754952075|Thruster Module|Component|A thruster module salvaged from crashed satellite remains. The more fuel left in the satellite when it was brought down, the better its condition.|
@@ -1198,6 +1192,7 @@
 |![](/vehicle.module.128.webp)|vehicle.module|878301596|Generic vehicle module|Component|Generic vehicle module|
 |![](/vending.machine.128.webp)|vending.machine|198438816|Vending Machine|Items|Trade your goods with other players safely by creating sell and buy orders.  If a raider gains access to the rear panel, they will have free reign over all of your goodies. Keep it safe.|
 |![](/venom.snake.128.webp)|venom.snake|-870140677|Snake Venom|Items|The venom of a snake. Used to create Incapacitate darts.|
+|![](/vest.metal.cobalt.128.webp)|vest.metal.cobalt|1561043322|Cobalt Metal Chest Plate|Attire|An old metal chest plate manufactured by Cobalt. Worn and reconfigured, it provides excellent protection.|
 |![](/wagon.128.webp)|wagon|996757362|Wagon|Misc|A train car.|
 |![](/walkietalkie.128.webp)|walkietalkie|-1416322465|Walkie Talkie|Items|A walkie talkie set to an unknown channel|
 |![](/wall.animal.fence.gate.128.webp)|wall.animal.fence.gate|1143376304|Animal Fence Gate|Construction|A gate for accessing your animal pen.|
