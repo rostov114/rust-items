@@ -155,6 +155,7 @@
 |![](/bottle.vodka.128.webp)|bottle.vodka|755224797|Vodka Bottle|
 |![](/bow.compound.128.webp)|bow.compound|884424049|Compound Bow|
 |![](/bow.hunting.128.webp)|bow.hunting|1443579727|Hunting Bow|
+|![](/box.hazmat.large.128.webp)|box.hazmat.large|-319568761|Hazmat Large Wood Box|
 |![](/box.repair.bench.128.webp)|box.repair.bench|803222026|Repair Bench|
 |![](/box.wooden.128.webp)|box.wooden|-180129657|Wood Storage Box|
 |![](/box.wooden.large.128.webp)|box.wooden.large|833533164|Large Wood Box|
@@ -560,6 +561,7 @@
 |![](/hat.wellipets.128.webp)|hat.wellipets|-507248640|Wellipets Hat|
 |![](/hat.wolf.128.webp)|hat.wolf|-1478212975|Wolf Headdress|
 |![](/hatchet.128.webp)|hatchet|-1252059217|Hatchet|
+|![](/hazmat.door.hinged.metal.128.webp)|hazmat.door.hinged.metal|518921775|Hazmat Sheet Metal Door|
 |![](/hazmat.krieg.128.webp)|hazmat.krieg|-902423513|Krieg Hazmat|
 |![](/hazmat.plague.128.webp)|hazmat.plague|-1587608109|Plague Doctor Hazmat Suit|
 |![](/hazmat.plushy.128.webp)|hazmat.plushy|1578317134|Hazmat Plushy|
@@ -917,6 +919,8 @@
 |![](/roadsign.kilt.128.webp)|roadsign.kilt|1850456855|Road Sign Kilt|
 |![](/roadsigns.128.webp)|roadsigns|1199391518|Road Signs|
 |![](/rock.128.webp)|rock|963906841|Rock|
+|![](/rock.sculptable.ice.128.webp)|rock.sculptable.ice|-1732699683|Sculptable Ice Rock|
+|![](/rock.sculptable.128.webp)|rock.sculptable|740465448|Sculptable Rock|
 |![](/rocket.launcher.dragon.128.webp)|rocket.launcher.dragon|-1315992997|Dragon Rocket Launcher|
 |![](/rocket.launcher.128.webp)|rocket.launcher|442886268|Rocket Launcher|
 |![](/rocket.launcher.rpg7.128.webp)|rocket.launcher.rpg7|494161326|RPG Launcher|

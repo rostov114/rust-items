@@ -155,6 +155,7 @@
 |[bottle.vodka](/bottle.vodka.png)|755224797|Vodka Bottle|Food|
 |[bow.compound](/bow.compound.png)|884424049|Compound Bow|Weapon|
 |[bow.hunting](/bow.hunting.png)|1443579727|Hunting Bow|Weapon|
+|[box.hazmat.large](/box.hazmat.large.png)|-319568761|Hazmat Large Wood Box|Items|
 |[box.repair.bench](/box.repair.bench.png)|803222026|Repair Bench|Items|
 |[box.wooden](/box.wooden.png)|-180129657|Wood Storage Box|Items|
 |[box.wooden.large](/box.wooden.large.png)|833533164|Large Wood Box|Items|
@@ -560,6 +561,7 @@
 |[hat.wellipets](/hat.wellipets.png)|-507248640|Wellipets Hat|Attire|
 |[hat.wolf](/hat.wolf.png)|-1478212975|Wolf Headdress|Attire|
 |[hatchet](/hatchet.png)|-1252059217|Hatchet|Tool|
+|[hazmat.door.hinged.metal](/hazmat.door.hinged.metal.png)|518921775|Hazmat Sheet Metal Door|Construction|
 |[hazmat.krieg](/hazmat.krieg.png)|-902423513|Krieg Hazmat|Attire|
 |[hazmat.plague](/hazmat.plague.png)|-1587608109|Plague Doctor Hazmat Suit|Attire|
 |[hazmat.plushy](/hazmat.plushy.png)|1578317134|Hazmat Plushy|Fun|
@@ -917,6 +919,8 @@
 |[roadsign.kilt](/roadsign.kilt.png)|1850456855|Road Sign Kilt|Attire|
 |[roadsigns](/roadsigns.png)|1199391518|Road Signs|Component|
 |[rock](/rock.png)|963906841|Rock|Tool|
+|[rock.sculptable.ice](/rock.sculptable.ice.png)|-1732699683|Sculptable Ice Rock|Tool|
+|[rock.sculptable](/rock.sculptable.png)|740465448|Sculptable Rock|Tool|
 |[rocket.launcher.dragon](/rocket.launcher.dragon.png)|-1315992997|Dragon Rocket Launcher|Weapon|
 |[rocket.launcher](/rocket.launcher.png)|442886268|Rocket Launcher|Weapon|
 |[rocket.launcher.rpg7](/rocket.launcher.rpg7.png)|494161326|RPG Launcher|Weapon|

@@ -155,6 +155,7 @@
 |![](/bottle.vodka.128.webp)|bottle.vodka|755224797|Vodka Bottle|Food|A bottle of Russian Vodka.|
 |![](/bow.compound.128.webp)|bow.compound|884424049|Compound Bow|Weapon|A very powerful bow. Can only be fully drawn while stationary. Keep still for bonus damage and speed.|
 |![](/bow.hunting.128.webp)|bow.hunting|1443579727|Hunting Bow|Weapon|Hunting Bow, useful for short to medium range combat and hunting.|
+|![](/box.hazmat.large.128.webp)|box.hazmat.large|-319568761|Hazmat Large Wood Box|Items|A padded airtight barrier for storing your valuable items. Stores up to 48 items.|
 |![](/box.repair.bench.128.webp)|box.repair.bench|803222026|Repair Bench|Items|You can repair your items here for a fraction of their construction cost. You may also use this to apply new skins to existing items.|
 |![](/box.wooden.128.webp)|box.wooden|-180129657|Wood Storage Box|Items|Keep your things in this wooden storage box. Stores up to 18 items.|
 |![](/box.wooden.large.128.webp)|box.wooden.large|833533164|Large Wood Box|Items|Keep your things in this wooden storage box. Stores up to 48 items.|
@@ -560,6 +561,7 @@
 |![](/hat.wellipets.128.webp)|hat.wellipets|-507248640|Wellipets Hat|Attire|A hat made of wellipets boots|
 |![](/hat.wolf.128.webp)|hat.wolf|-1478212975|Wolf Headdress|Attire|A headdress made out of the scraped out head of a wolf.|
 |![](/hatchet.128.webp)|hatchet|-1252059217|Hatchet|Tool|A Hatchet, useful for chopping trees and dismembering corpses.|
+|![](/hazmat.door.hinged.metal.128.webp)|hazmat.door.hinged.metal|518921775|Hazmat Sheet Metal Door|Construction|A hazmat medium strength door, vulnerable to explosives. A padded airtight barrier to keep radioactive grubs from getting in.|
 |![](/hazmat.krieg.128.webp)|hazmat.krieg|-902423513|Krieg Hazmat|Attire|A Krieg Hazmat Suit, standard issue for those who never retreat.|
 |![](/hazmat.plague.128.webp)|hazmat.plague|-1587608109|Plague Doctor Hazmat Suit|Attire|The Plague Doctor delivers no cure - only death and decay. Bring out your dead, or prepare to join them.|
 |![](/hazmat.plushy.128.webp)|hazmat.plushy|1578317134|Hazmat Plushy|Fun|A plushy of your favourite outfit made by the fabulous people at YouTooz.com|
@@ -917,6 +919,8 @@
 |![](/roadsign.kilt.128.webp)|roadsign.kilt|1850456855|Road Sign Kilt|Attire|A shoddy piece of leg armor made from roadsigns. Moderate protection from melee and projectiles.|
 |![](/roadsigns.128.webp)|roadsigns|1199391518|Road Signs|Component|Some road signs made of metal.|
 |![](/rock.128.webp)|rock|963906841|Rock|Tool|A Rock. The most basic melee weapon and gathering tool.|
+|![](/rock.sculptable.ice.128.webp)|rock.sculptable.ice|-1732699683|Sculptable Ice Rock|Tool|An ice rock you can carve into whatever you like.|
+|![](/rock.sculptable.128.webp)|rock.sculptable|740465448|Sculptable Rock|Tool|A rock you can carve into whatever you like.|
 |![](/rocket.launcher.dragon.128.webp)|rocket.launcher.dragon|-1315992997|Dragon Rocket Launcher|Weapon|Unmatched craftsmanship meets devastating firepower.|
 |![](/rocket.launcher.128.webp)|rocket.launcher|442886268|Rocket Launcher|Weapon|Unmatched craftsmanship meets devastating firepower.|
 |![](/rocket.launcher.rpg7.128.webp)|rocket.launcher.rpg7|494161326|RPG Launcher|Weapon|Unmatched craftsmanship meets devastating firepower.|
@@ -966,7 +970,7 @@
 |![](/scraptea.pure.128.webp)|scraptea.pure|2024467711|Pure Scrap Tea|Food|A pure scrap tea, temporarily increases the amount of scrap you receive from barrels a large amount.|
 |![](/scraptea.pure.milky.128.webp)|scraptea.pure.milky|-1057052157|Milky Pure Scrap Tea|Food|A pure scrap tea, temporarily increases the amount of scrap you receive from barrels a large amount. Enriched with milk to make the effect last longer.|
 |![](/scraptransportheli.128.webp)|scraptransportheli|375473148|Scrap Transport Helicopter|Misc||
-|![](/sculpture.ice.128.webp)|sculpture.ice|504109620|Ice Sculpture|Fun|A block of ice you can sculpt and light up with electric power.|
+|![](/sculpture.ice.128.webp)|sculpture.ice|504109620|Ice Sculpture|Fun|A block of ice you can sculpt.|
 |![](/sculpture.rock.128.webp)|sculpture.rock|1852905808|Stone Sculpture|Fun|A block of stone you can sculpt.|
 |![](/searchlight.128.webp)|searchlight|2087678962|Search Light|Electrical|A Large, wide beam, aimable light source.|
 |![](/secretlabchair.128.webp)|secretlabchair|567871954|Secretlab Chair|Items|A luxurious, comfortable chair for long sessions of CCTV watching.|
