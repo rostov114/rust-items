@@ -553,6 +553,7 @@
 |![](/hat.gas.mask.128.webp)|hat.gas.mask|1659114910|Gas Mask|Attire|A Gas Mask|
 |![](/hat.horsemask.128.webp)|hat.horsemask|-418359052|Horse Mask|Attire|A Beautifully crafted red and gold Horse mask to celebrate the 2026 Lunar New Year. This item replaces the wolf headdress.|
 |![](/hat.miner.128.webp)|hat.miner|-1539025626|Miners Hat|Attire|A leather cap with a flashlight attached. It uses Low Grade Fuel and can be activated from the inventory.|
+|![](/hat.nutcracker.128.webp)|hat.nutcracker|890418251|Nutcracker Face Mask|Attire|A Nutcracker-themed Metal Face Mask. Its mouth moves when you talk through the mic.|
 |![](/hat.oxmask.128.webp)|hat.oxmask|1315082560|Ox Mask|Attire|An Ox mask to celebrate the 2021 Lunar New Year.|
 |![](/hat.rabbitmask.128.webp)|hat.rabbitmask|-986782031|Rabbit Mask|Attire|A Beautifully crafted Rabbit mask to celebrate the 2023 Lunar New Year|
 |![](/hat.ratmask.128.webp)|hat.ratmask|271048478|Rat Mask|Attire|A Beautifully crafted bronze and gold Rat mask to celebrate the 2020 Lunar New Year. This item replaces the wolf headdress.|
