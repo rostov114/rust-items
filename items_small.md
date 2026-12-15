@@ -553,6 +553,7 @@
 |![](/hat.gas.mask.128.webp)|hat.gas.mask|1659114910|Gas Mask|
 |![](/hat.horsemask.128.webp)|hat.horsemask|-418359052|Horse Mask|
 |![](/hat.miner.128.webp)|hat.miner|-1539025626|Miners Hat|
+|![](/hat.nutcracker.128.webp)|hat.nutcracker|890418251|Nutcracker Face Mask|
 |![](/hat.oxmask.128.webp)|hat.oxmask|1315082560|Ox Mask|
 |![](/hat.rabbitmask.128.webp)|hat.rabbitmask|-986782031|Rabbit Mask|
 |![](/hat.ratmask.128.webp)|hat.ratmask|271048478|Rat Mask|
