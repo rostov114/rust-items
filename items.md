@@ -564,6 +564,7 @@
 |![](/hatchet.128.webp)|hatchet|-1252059217|Hatchet|Tool|A Hatchet, useful for chopping trees and dismembering corpses.|
 |![](/hazmat.door.hinged.metal.128.webp)|hazmat.door.hinged.metal|518921775|Hazmat Sheet Metal Door|Construction|A hazmat medium strength door, vulnerable to explosives. A padded airtight barrier to keep radioactive grubs from getting in.|
 |![](/hazmat.krieg.128.webp)|hazmat.krieg|-902423513|Krieg Hazmat|Attire|A Krieg Hazmat Suit, standard issue for those who never retreat.|
+|![](/hazmat.pickaxe.128.webp)|hazmat.pickaxe|474510804|Hazmat Pickaxe|Tool|A pickaxe made from a recycled hazmat suit, useful for gathering ore from rocks.|
 |![](/hazmat.plague.128.webp)|hazmat.plague|-1587608109|Plague Doctor Hazmat Suit|Attire|The Plague Doctor delivers no cure - only death and decay. Bring out your dead, or prepare to join them.|
 |![](/hazmat.plushy.128.webp)|hazmat.plushy|1578317134|Hazmat Plushy|Fun|A plushy of your favourite outfit made by the fabulous people at YouTooz.com|
 |![](/hazmatsuit.arcticsuit.128.webp)|hazmatsuit.arcticsuit|-470439097|Arctic Suit|Attire|An arctic variant of the hazmat suit which trades radiation for cold protection.|
