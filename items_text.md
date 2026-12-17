@@ -564,6 +564,7 @@
 |[hatchet](/hatchet.png)|-1252059217|Hatchet|Tool|
 |[hazmat.door.hinged.metal](/hazmat.door.hinged.metal.png)|518921775|Hazmat Sheet Metal Door|Construction|
 |[hazmat.krieg](/hazmat.krieg.png)|-902423513|Krieg Hazmat|Attire|
+|[hazmat.pickaxe](/hazmat.pickaxe.png)|474510804|Hazmat Pickaxe|Tool|
 |[hazmat.plague](/hazmat.plague.png)|-1587608109|Plague Doctor Hazmat Suit|Attire|
 |[hazmat.plushy](/hazmat.plushy.png)|1578317134|Hazmat Plushy|Fun|
 |[hazmatsuit.arcticsuit](/hazmatsuit.arcticsuit.png)|-470439097|Arctic Suit|Attire|
