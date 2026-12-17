@@ -155,6 +155,7 @@
 |![](/bottle.vodka.128.webp)|bottle.vodka|755224797|Vodka Bottle|
 |![](/bow.compound.128.webp)|bow.compound|884424049|Compound Bow|
 |![](/bow.hunting.128.webp)|bow.hunting|1443579727|Hunting Bow|
+|![](/box.hazmat.large.128.webp)|box.hazmat.large|-319568761|Hazmat Large Wood Box|
 |![](/box.repair.bench.128.webp)|box.repair.bench|803222026|Repair Bench|
 |![](/box.wooden.128.webp)|box.wooden|-180129657|Wood Storage Box|
 |![](/box.wooden.large.128.webp)|box.wooden.large|833533164|Large Wood Box|
@@ -554,6 +555,7 @@
 |![](/hat.gas.mask.128.webp)|hat.gas.mask|1659114910|Gas Mask|
 |![](/hat.horsemask.128.webp)|hat.horsemask|-418359052|Horse Mask|
 |![](/hat.miner.128.webp)|hat.miner|-1539025626|Miners Hat|
+|![](/hat.nutcracker.128.webp)|hat.nutcracker|890418251|Nutcracker Face Mask|
 |![](/hat.oxmask.128.webp)|hat.oxmask|1315082560|Ox Mask|
 |![](/hat.rabbitmask.128.webp)|hat.rabbitmask|-986782031|Rabbit Mask|
 |![](/hat.ratmask.128.webp)|hat.ratmask|271048478|Rat Mask|
@@ -562,7 +564,9 @@
 |![](/hat.wellipets.128.webp)|hat.wellipets|-507248640|Wellipets Hat|
 |![](/hat.wolf.128.webp)|hat.wolf|-1478212975|Wolf Headdress|
 |![](/hatchet.128.webp)|hatchet|-1252059217|Hatchet|
+|![](/hazmat.door.hinged.metal.128.webp)|hazmat.door.hinged.metal|518921775|Hazmat Sheet Metal Door|
 |![](/hazmat.krieg.128.webp)|hazmat.krieg|-902423513|Krieg Hazmat|
+|![](/hazmat.pickaxe.128.webp)|hazmat.pickaxe|474510804|Hazmat Pickaxe|
 |![](/hazmat.plague.128.webp)|hazmat.plague|-1587608109|Plague Doctor Hazmat Suit|
 |![](/hazmat.plushy.128.webp)|hazmat.plushy|1578317134|Hazmat Plushy|
 |![](/hazmatsuit.arcticsuit.128.webp)|hazmatsuit.arcticsuit|-470439097|Arctic Suit|
@@ -919,6 +923,8 @@
 |![](/roadsign.kilt.128.webp)|roadsign.kilt|1850456855|Road Sign Kilt|
 |![](/roadsigns.128.webp)|roadsigns|1199391518|Road Signs|
 |![](/rock.128.webp)|rock|963906841|Rock|
+|![](/rock.sculptable.ice.128.webp)|rock.sculptable.ice|-1732699683|Sculptable Ice Rock|
+|![](/rock.sculptable.128.webp)|rock.sculptable|740465448|Sculptable Rock|
 |![](/rocket.launcher.dragon.128.webp)|rocket.launcher.dragon|-1315992997|Dragon Rocket Launcher|
 |![](/rocket.launcher.128.webp)|rocket.launcher|442886268|Rocket Launcher|
 |![](/rocket.launcher.rpg7.128.webp)|rocket.launcher.rpg7|494161326|RPG Launcher|
