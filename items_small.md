@@ -564,6 +564,7 @@
 |![](/hatchet.128.webp)|hatchet|-1252059217|Hatchet|
 |![](/hazmat.door.hinged.metal.128.webp)|hazmat.door.hinged.metal|518921775|Hazmat Sheet Metal Door|
 |![](/hazmat.krieg.128.webp)|hazmat.krieg|-902423513|Krieg Hazmat|
+|![](/hazmat.pickaxe.128.webp)|hazmat.pickaxe|474510804|Hazmat Pickaxe|
 |![](/hazmat.plague.128.webp)|hazmat.plague|-1587608109|Plague Doctor Hazmat Suit|
 |![](/hazmat.plushy.128.webp)|hazmat.plushy|1578317134|Hazmat Plushy|
 |![](/hazmatsuit.arcticsuit.128.webp)|hazmatsuit.arcticsuit|-470439097|Arctic Suit|
